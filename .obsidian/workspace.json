@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "vault/00_最初に読む.md",
+                "file": "vault/調査メモ/20261226-ito-news 1.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,24 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "00_最初に読む"
+              "title": "20261226-ito-news 1"
+            }
+          },
+          {
+            "id": "43ec0653f87ad004",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "vault/テーマ.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "テーマ"
             }
           }
         ]
@@ -102,7 +119,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "vault/00_最初に読む.md",
+                "file": "vault/調査メモ/20261226-ito-news 1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -121,7 +138,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "vault/00_最初に読む.md",
+                "file": "vault/調査メモ/20261226-ito-news 1.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -164,7 +181,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "vault/00_最初に読む.md",
+                "file": "vault/調査メモ/20261226-ito-news 1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -192,5 +209,14 @@
     }
   },
   "active": "6bfb1df6e454530a",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "vault/テーマ.md",
+    "vault/調査メモ/20261226-ito-news 1 1.md",
+    "vault/調査メモ/20261226-ito-news 1.md",
+    "vault/調査メモ/20261226-ito-news.md",
+    "vault/調査メモ/見本_演習用.md",
+    "無題のファイル 1.md",
+    "無題のファイル.md",
+    "vault/00_最初に読む.md"
+  ]
 }
